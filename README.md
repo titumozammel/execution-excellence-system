@@ -1,6 +1,6 @@
 # Execution Excellence System (EES)
 
-## Execution should make future execution stronger, not merely today’s result better.
+## What would allow reliable execution to continue next cycle?
 
 **Md. Mozammel Hoque**  
 *Independent Management Researcher · Originator of Human Energy Economics (HEE)*
@@ -9,31 +9,33 @@
 **Initial publication date: 31 October 2026**  
 [HEE Core](https://github.com/titumozammel/human-energy-economics) · [Author profile](https://github.com/titumozammel) · [HEE Case Studies](https://github.com/titumozammel/hee-case-studies) · [OSF](https://github.com/titumozammel/operational-silence-framework) · [3C](https://github.com/titumozammel/3c-strategic-approach) · [5R Cascade](https://github.com/titumozammel/5r-cascade-framework) · [HEEn](https://github.com/titumozammel/human-energy-enablement) · [EES](https://github.com/titumozammel/execution-excellence-system)
 
-**In 60 seconds.** Fixing a problem once is not the same as making execution reliable. EES is a cycle: find what limits reliable execution, fix what matters most, control the gain, learn from the results, and strengthen the ability to execute again. A completed fix does not show that the improvement will hold. → [Use it today](#use-it-today)
+**In 60 seconds.** Fixing a problem once is not the same as making execution reliable. EES is a cycle: find what limits reliable execution, fix what matters most, control the gain, learn from the results, and strengthen the ability to execute again. A completed fix does not show that the improvement will hold. → [A situation to consider](#use-it-today)
 
-> **Status.** EES comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. Try it in your context, and tell the author what you find.
+> **Status.** EES comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. You are welcome to examine whether it fits your context, and to tell the author what you find.
 
-**Start here:** **[Use it today](#use-it-today)** is the front door: three questions and a worked example. Then use the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
+**A possible starting point:** **[A situation to consider](#use-it-today)** is the front door: three questions and a worked example. Other possible entry points include the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
 
 EES is readable on its own; cross-references exist because it is one of a family of companion frameworks, not a comprehensive method.
 
-## Use it today
+<a id="use-it-today"></a>
 
-You do not need to know the rest of HEE to use this card. Start with one situation from your own work.
+## A situation to consider
 
-**Use it when:** intended work is not becoming reliable results, or fixes keep slipping back.
+This short section offers questions and an invented example. It can be read independently of the rest of HEE.
 
-**Start with context:** When does the execution gap occur, what does it concern, and where? ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+**Where it may fit:** intended work is not becoming reliable results, or fixes keep slipping back.
 
-**Ask:**
+**Context to consider:** When does the execution gap occur, what does it concern, and where? ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+
+**Questions to consider:**
 
 1. **Find:** what is preventing reliable execution now?
 2. **Fix** and **Control:** what should change first, and how do we hold the gain with proportionate control?
 3. **Adapt** and **Grow:** what did we learn, and what must be stronger next time?
 
-**First step this week:** Pick one problem that came back. Write what you changed. Then ask whether that changed the condition that produces the problem.
+**A possible first step:** One problem that came back: what was changed, and did it change the condition that produces the problem?
 
-**You get:** a repeating cycle with an owner, a stop rule, and a recorded decision at each pass.
+**What you may find:** a repeating cycle with an owner, a stop rule, and a recorded decision at each pass.
 
 ### Explained by example **[Illustrative]**
 
@@ -43,11 +45,11 @@ You do not need to know the rest of HEE to use this card. Start with one situati
 
 **Find.** Lateness is a symptom. I would trace it: orders confirmed after 4 pm miss the truck, and confirmation waits for one manager. Approval arrangements are a candidate explanation; check them against dispatch records and other possible causes.
 
-**Fix.** Delegate confirmation under a stated value, with an owner and a stop rule.
+**Fix.** With the appropriate authority, I would consider a bounded delegation trial under a stated value, with an owner and a stop rule.
 
 **Control.** One indicator, reviewed weekly. Not a new report.
 
-**Adapt.** Record a decision at the review: keep the delegation, change the cut-off time, or revert. What we learned becomes a decision.
+**Adapt.** At review, I would record the reasons for retaining, changing or reversing the arrangement. What we learned becomes a decision.
 
 **Grow.** Next cycle, check whether overtime fell and whether the manager's time went to something that matters.
 
@@ -55,9 +57,9 @@ You do not need to know the rest of HEE to use this card. Start with one situati
 
 **Scope.** This guide focuses on execution already underway. For planned work, examine readiness and foreseeable constraints; actual execution outcomes remain untested. More control is not automatically better execution; excessive control can add delay.
 
-**A useful next step:** before you act, check your decision against the four [Decision Point](#the-decision-point) assessments; afterwards record in a few lines what you saw, what you changed, and what you will check next cycle, then look again.
+The four [Decision Point](#the-decision-point) assessments offer another perspective. A brief review note could capture observations, changes and questions for the next cycle.
 
-**Go deeper:** [The EES cycle](#the-ees-cycle) · [Eight execution-constraint domains](#eight-execution-constraint-domains) · [One case from question to review](#one-case-from-question-to-review)
+**Further exploration:** [The EES cycle](#the-ees-cycle) · [Eight execution-constraint domains](#eight-execution-constraint-domains) · [One case from question to review](#one-case-from-question-to-review)
 
 **Not sure this is the right tool?** [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each. · [HEE Core](https://github.com/titumozammel/human-energy-economics)
 
@@ -70,19 +72,19 @@ We fix the problem, and it returns. This guide shows where to enter EES for your
 | Audience | What you can take away | Start here | First useful step | Suggested time |
 | --- | --- | --- | --- | --- |
 | **Board and audit committee** | A way to ask whether a fix changed the condition that produced the problem | [Owner view: one page](#owner-view-one-page). Then skim: [Sustainability, capacity, and value](#sustainability-capacity-and-value) | Ask what was checked, a few cycles later, to see whether the fix held | 10 min |
-| **CEO, C-suite, and owners** | A cycle (Find, Fix, Control, Adapt, Grow) for problems that return after being fixed | [Use it today](#use-it-today), [Owner view: one page](#owner-view-one-page). Then skim: [The EES cycle](#the-ees-cycle) | Choose one problem that keeps returning and ask what condition produces it | 15 min |
+| **CEO, C-suite, and owners** | A cycle (Find, Fix, Control, Adapt, Grow) for problems that return after being fixed | [A situation to consider](#use-it-today), [Owner view: one page](#owner-view-one-page). Then skim: [The EES cycle](#the-ees-cycle) | Choose one problem that keeps returning and ask what condition produces it | 15 min |
 | **Operations managers and team leaders** | Eight domains to check when execution slips | [The EES cycle](#the-ees-cycle), [Eight execution-constraint domains](#eight-execution-constraint-domains). Then skim: [Working principles](#working-principles) | Walk one recurring slip through the cycle and the eight domains | 25 min |
 | **Practitioners and consultants** | A diagnostic architecture and a lens (HEART, HEAD, HAND, FLOW) for recurring execution problems | [Diagnostic architecture](#diagnostic-architecture), [One case from question to review](#one-case-from-question-to-review). Then skim: [The HEART × HEAD × HAND × FLOW lens](#the-heart--head--hand--flow-lens) | Apply the cycle to one live problem and record what remains Unknown | 40 min |
 | **Researchers** | Open questions and how EES could be tested | [Open questions](#research-agenda-and-tests), then [EES: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#ees-research-agenda-and-tests) in Research notes | Choose one open question and plan a fair test | 30 min |
-| **New to HEE** | Why a fix and a durable fix are different questions | [Use it today](#use-it-today), [The question EES answers](#the-question-ees-answers). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one problem of your own that returned | 10 min |
+| **New to HEE** | Why a fix and a durable fix are different questions | [A situation to consider](#use-it-today), [The question EES answers](#the-question-ees-answers). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one problem of your own that returned | 10 min |
 
 *Times are suggestions, not measurements. The first useful step is a suggestion; the decision stays yours.*
 
 **Also useful for any role:** [The Decision Point](#the-decision-point) for judging a decision, and [HEE in four questions](#hee-in-four-questions) for the HEE frame before the detail here.
 
-**First step for every role:** write one line each for your Time, Object, and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then use the role row that fits.
+**A possible starting point for any role:** a brief line each for Time, Object and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then the role row that fits.
 
-**Only five minutes?** Read [Use it today](#use-it-today), then [The EES cycle](#the-ees-cycle).
+**For a brief visit,** [A situation to consider](#use-it-today) and then [The EES cycle](#the-ees-cycle) offer a possible starting point.
 
 **You can defer on a first reading:** the descriptive progression, the Related approaches note, and the Open questions, unless you are a researcher. Read the evidence-status summary before applying the guidance.
 
@@ -132,7 +134,7 @@ In the Core’s vocabulary, an unreliable-execution signal is an **Execution Def
 
 **Speed [H].** Rigor scales with the stakes. An urgent, reversible decision can start with a first pass across the domains, a reversible first step, and a stop rule; a full study is not required. The [question map](#find-your-question) lists where else to look.
 
-**Ask your team for:** the problem stated without a cause; the domains considered and the evidence for each; the priority and what was Unknown; the fix, its stop rule, and its owner; the controls and their cost; what was learned and what changed; the next-cycle capacity check.
+**Questions for a team conversation:** the problem stated without a cause; the domains considered and the evidence for each; the priority and what was Unknown; the fix, its stop rule, and its owner; the controls and their cost; what was learned and what changed; the next-cycle capacity check.
 
 **Do not:** treat activity as execution; fix the most visible problem by default; add control because a result slipped; call a result sustainable because it was achieved once.
 
@@ -140,9 +142,9 @@ What EES has and has not shown is in the [evidence status](#status-and-evidence)
 
 ## Find your question
 
-| Question | Primary function | Asked by | Answered in | Decision it unlocks |
+| Question | Primary function | Asked by | Answered in | Decision it may inform |
 | --- | --- | --- | --- | --- |
-| Is this the right tool for my situation? | Choose a tool | All readers | [Use it today](#use-it-today): when to use EES, three questions, and a worked example | Whether to use EES or open another tool |
+| Is this the right tool for my situation? | Choose a tool | All readers | [A situation to consider](#use-it-today): when to use EES, three questions, and a worked example | Whether to use EES or open another tool |
 | What exactly does EES help me decide? | Define scope | All readers | [Status and evidence](#status-and-evidence); [central question](#the-question-ees-answers) | Whether EES is a suitable starting point |
 | Why is execution unreliable? | Find the limiting condition | Practitioner, owner | [Find](#find): separating symptoms from limiting conditions; [Diagnostic architecture](#diagnostic-architecture): eight domains to examine | Which domains to examine and what evidence to seek |
 | Which constraint matters most? | Set priority | Owner, practitioner | [Execution Constraint Intelligence](#diagnostic-architecture) | What to fix first |
@@ -156,7 +158,7 @@ What EES has and has not shown is in the [evidence status](#status-and-evidence)
 | How do four decision concepts apply to execution? | Separate assessments | Owner, learner, auditor | [The Decision Point](#the-decision-point) | What to improve and what evidence to review |
 | What does the practice record establish about EES? | Judge practice evidence | Researcher, practitioner | [Case studies](#relationship-to-the-hee-case-studies-practice-record) | Whether an example informs a hypothesis or needs a new test |
 | What would support, narrow, or falsify EES? | Design a fair test | Researcher | [Open questions](#research-agenda-and-tests) | Which study to run and what claim to revise |
-| Which HEE repository should I read next? | Route onward | All readers | [Go further](#go-further) | Where to continue without reading every repository |
+| Which HEE repository should I read next? | Route onward | All readers | [Further exploration](#go-further) | Where to continue without reading every repository |
 
 *Not sure where to begin? [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each.*
 
@@ -436,13 +438,15 @@ These questions are still open. Each needs a fair test before EES can claim more
 - Do the Two Checks add anything to a results-only assessment?
 - Can readers find what they need faster in this guide?
 
-The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire EES are in Research notes: [EES: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#ees-research-agenda-and-tests). You do not need them to use EES. To try EES in your own setting now, use the learner exercise in [Go further](#go-further).
+The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire EES are in Research notes: [EES: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#ees-research-agenda-and-tests). You do not need them to use EES. To try EES in your own setting now, use the learner exercise in [Further exploration](#go-further).
 
 <a id="domain-coding-sheet-and-first-reliability-check"></a>
 The coding sheet and first reliability check are in Research notes: [EES coding material](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#domain-coding-sheet-and-first-reliability-check).
 
 
-## Go further
+<a id="go-further"></a>
+
+## Further exploration
 
 Choose the destination that answers your next question. You need not read every repository.
 
